@@ -1,0 +1,37 @@
+========================================
+        NEW ORDER RECEIVED
+========================================
+
+Order Number: DS-20260720-2876
+Order Date: July 20, 2026, 3:44 pm
+
+-------- CUSTOMER DETAILS --------
+Full Name: oke
+Email: mako@yahoo.com
+Phone: 908875665
+
+-------- DELIVERY ADDRESS --------
+Address: teteyhgdgddhg
+City: ENUGU
+State: Edo
+Country: Nigeria
+
+-------- ORDER DETAILS --------
+Men&#039;s T-Shirt (Qty: 1) - ₦15,000
+Men&#039;s Polo Shirt (Qty: 1) - ₦25,000
+Men&#039;s Formal Shirt (Qty: 1) - ₦22,000
+Men&#039;s Suit (Qty: 1) - ₦85,000
+
+Total Amount: ₦147,000.00
+
+-------- DELIVERY & PAYMENT --------
+Delivery Option: Standard Delivery
+Payment Method: Bank Transfer
+Payment Receipt: uploads/receipts/1784555056_WhatsAppImage2026-07-16at8.27.08AM1.jpeg
+
+-------- ADDITIONAL NOTES --------
+None provided
+
+========================================
+Order Status: PENDING
+========================================

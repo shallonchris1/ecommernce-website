@@ -1,0 +1,36 @@
+========================================
+        NEW ORDER RECEIVED
+========================================
+
+Order Number: DS-20260720-9169
+Order Date: July 20, 2026, 11:19 am
+
+-------- CUSTOMER DETAILS --------
+Full Name: oke
+Email: mako@yahoo.com
+Phone: 23344455
+
+-------- DELIVERY ADDRESS --------
+Address: teteyhgdgddhg
+City: ENUGU
+State: Abia
+Country: Nigeria
+
+-------- ORDER DETAILS --------
+Gold Chain (Qty: 1) - ₦55,000
+Polo Shirt (Qty: 1) - ₦25,000
+Designer Hand Bag (Qty: 1) - ₦45,000
+
+Total Amount: ₦125,000.00
+
+-------- DELIVERY & PAYMENT --------
+Delivery Option: Standard Delivery
+Payment Method: Bank Transfer
+Payment Receipt: uploads/receipts/1784539189_WhatsAppImage2026-07-16at8.27.08AM.jpeg
+
+-------- ADDITIONAL NOTES --------
+None provided
+
+========================================
+Order Status: PENDING
+========================================

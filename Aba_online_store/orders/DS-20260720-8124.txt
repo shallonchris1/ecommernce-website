@@ -1,0 +1,36 @@
+========================================
+        NEW ORDER RECEIVED
+========================================
+
+Order Number: DS-20260720-8124
+Order Date: July 20, 2026, 11:35 am
+
+-------- CUSTOMER DETAILS --------
+Full Name: joe
+Email: edu@gmail.com
+Phone: 908875665
+
+-------- DELIVERY ADDRESS --------
+Address: teteyhgdgddhg
+City: qewwerwr
+State: Federal Capital Territory
+Country: Nigeria
+
+-------- ORDER DETAILS --------
+Men&#039;s Outer Jacket (Qty: 1) - ₦55,000
+Premium Jeans (Qty: 1) - ₦35,000
+Luxury Watch (Qty: 1) - ₦120,000
+
+Total Amount: ₦210,000.00
+
+-------- DELIVERY & PAYMENT --------
+Delivery Option: Standard Delivery
+Payment Method: Bank Transfer
+Payment Receipt: uploads/receipts/1784540130_WhatsAppImage2026-07-17at4.01.19AM.jpeg
+
+-------- ADDITIONAL NOTES --------
+None provided
+
+========================================
+Order Status: PENDING
+========================================

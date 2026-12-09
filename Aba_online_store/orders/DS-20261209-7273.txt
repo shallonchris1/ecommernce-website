@@ -1,0 +1,38 @@
+========================================
+        NEW ORDER RECEIVED
+========================================
+
+Order Number: DS-20261209-7273
+Order Date: December 9, 2026, 12:08 pm
+
+-------- CUSTOMER DETAILS --------
+Full Name: joe
+Email: edu@gmail.com
+Phone: +2347062868826
+
+-------- DELIVERY ADDRESS --------
+Address: teteyhgdgddhg
+City: qewwerwr
+State: Federal Capital Territory
+Country: Nigeria
+
+-------- ORDER DETAILS --------
+Men&#039;s T-Shirt (Qty: 3) - ₦45,000
+Men&#039;s Polo Shirt (Qty: 1) - ₦25,000
+Formal Belt (Qty: 1) - ₦18,000
+Chain Belt (Qty: 2) - ₦44,000
+Silk Scarf (Qty: 1) - ₦12,000
+
+Total Amount: ₦144,000.00
+
+-------- DELIVERY & PAYMENT --------
+Delivery Option: Standard Delivery
+Payment Method: Bank Transfer
+Payment Receipt: uploads/receipts/1796814532_wardrobe.jpeg
+
+-------- ADDITIONAL NOTES --------
+None provided
+
+========================================
+Order Status: PENDING
+========================================

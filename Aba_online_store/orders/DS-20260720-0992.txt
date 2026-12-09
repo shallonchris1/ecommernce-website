@@ -1,0 +1,36 @@
+========================================
+        NEW ORDER RECEIVED
+========================================
+
+Order Number: DS-20260720-0992
+Order Date: July 20, 2026, 12:52 pm
+
+-------- CUSTOMER DETAILS --------
+Full Name: eze
+Email: eze@gmail.com
+Phone: 23344455
+
+-------- DELIVERY ADDRESS --------
+Address: teteyhgdgddhg
+City: ENUGU
+State: Delta
+Country: Nigeria
+
+-------- ORDER DETAILS --------
+Women&#039;s Hand Bag (Qty: 2) - ₦90,000
+Women&#039;s Luxury Dress (Qty: 2) - ₦130,000
+Women&#039;s Footwear (Qty: 1) - ₦45,000
+
+Total Amount: ₦265,000.00
+
+-------- DELIVERY & PAYMENT --------
+Delivery Option: Standard Delivery
+Payment Method: Bank Transfer
+Payment Receipt: uploads/receipts/1784544774_WhatsAppImage2026-07-16at4.34.07AM.jpeg
+
+-------- ADDITIONAL NOTES --------
+None provided
+
+========================================
+Order Status: PENDING
+========================================

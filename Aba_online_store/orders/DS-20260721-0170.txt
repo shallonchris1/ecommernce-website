@@ -1,0 +1,37 @@
+========================================
+        NEW ORDER RECEIVED
+========================================
+
+Order Number: DS-20260721-0170
+Order Date: July 21, 2026, 1:41 pm
+
+-------- CUSTOMER DETAILS --------
+Full Name: joe young
+Email: joe@gmail.com
+Phone: 090784673354
+
+-------- DELIVERY ADDRESS --------
+Address: no 4 suncity layout
+City: enugu
+State: Enugu
+Country: Nigeria
+
+-------- ORDER DETAILS --------
+Men&#039;s Senator Wear (Qty: 1) - ₦75,000
+Men&#039;s Polo Shirt (Qty: 1) - ₦25,000
+Gold Chain (Qty: 1) - ₦55,000
+Polo Shirt (Qty: 1) - ₦25,000
+
+Total Amount: ₦180,000.00
+
+-------- DELIVERY & PAYMENT --------
+Delivery Option: Standard Delivery
+Payment Method: Bank Transfer
+Payment Receipt: uploads/receipts/1784634099_WhatsAppImage2026-07-20at6.39.24AM.jpeg
+
+-------- ADDITIONAL NOTES --------
+None provided
+
+========================================
+Order Status: PENDING
+========================================
